@@ -1,5 +1,7 @@
 Flask
 numpy
+scipy
+networkx
 scikit-fuzzy
 matplotlib
 gunicorn
